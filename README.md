@@ -9,12 +9,14 @@ python-exercises/
 ├── IO/
 │   ├── greetings.py
 │   ├── hello_world.py
-│   ├── salary_calculator.py
 │   └── temperature_conversor.py
+├── conditionals/
+├── salary_calculator.py
 └── README.md
 ```
 
 IO/ — exercícios iniciais de entrada e saída (input / print), manipulação básica de valores e cálculos simples.
+conditionals/ — decisões e desvios de fluxo com if, elif e else, comparações e operadores lógicos.
 
 ▶️ Como Executar
 Com o Python instalado, navegue até a pasta do repositório no terminal e execute o arquivo desejado:
