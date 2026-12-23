@@ -1,7 +1,11 @@
 print("Olá, por favor informe os dados a seguir\n")
 
-worked_hours = float(input("Horas trabalhadas: "))
-hourly_rate = float(input("\nValor por hora: "))
+try:
+    worked_hours = float(input("Horas trabalhadas: "))
+    hourly_rate = float(input("\nValor por hora: "))
+except ValueError:
+    print("Erro. Por favor digite apenas números.")
+    quit()
 
 if worked_hours > 40:
     payment = 40 * hourly_rate
