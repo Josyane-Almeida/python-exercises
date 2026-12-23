@@ -11,7 +11,7 @@ python-exercises/
 │   ├── hello_world.py
 │   └── temperature_conversor.py
 ├── conditionals/
-├── salary_calculator.py
+│   ├── salary_calculator.py
 └── README.md
 ```
 
