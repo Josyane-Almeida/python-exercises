@@ -25,4 +25,4 @@ Com o Python instalado, navegue até a pasta do repositório no terminal e execu
 python IO/hello_world.py
 ```
 
-Substitua hello_world.py pelo nome do exercício que você quer rodar.
+Substitua o caminhho pelo nome do exercício que você quer rodar.
