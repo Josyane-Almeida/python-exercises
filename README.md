@@ -12,6 +12,7 @@ python-exercises/
 │   └── temperature_conversor.py
 ├── conditionals/
 │   ├── salary_calculator.py
+│   └── grade.py
 └── README.md
 ```
 
